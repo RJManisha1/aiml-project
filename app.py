@@ -1,6 +1,8 @@
+import os
 import streamlit as st
-import pandas as pd
-import pickle
+
+st.write("Current Directory:", os.getcwd())
+st.write("Files:", os.listdir())
 
 model = pickle.load(open("model.pkl", "rb"))
 
